@@ -1,0 +1,9 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+admin_password  = "TroquePorUmaSenhaForte#2025"
+
+# Opcionais (descomente para customizar):
+# prefix         = "lab"
+# location       = "canadacentral"
+# vm_size        = "Standard_B2s"
+# admin_username = "azureadmin"
+# sql_admin_login = "sqladmin"

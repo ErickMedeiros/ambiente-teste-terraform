@@ -1,0 +1,28 @@
+# Diretório de plugins e cache do Terraform
+.terraform/
+.terraform.lock.hcl
+
+# State files - contêm dados sensíveis
+terraform.tfstate
+terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+
+# Arquivos de variáveis com dados sensíveis
+terraform.tfvars
+*.auto.tfvars
+
+# Arquivos de plano
+*.tfplan
+
+# Logs
+crash.log
+crash.*.log
+tf_debug*.log
+
+# Arquivos de ambiente local
+.env
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
